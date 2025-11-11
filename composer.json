@@ -1,0 +1,12 @@
+{
+    "name": "flynsarmy/multisite-export-users",
+    "description": "Export all users to a CSV file",
+    "type": "wordpress-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Flyn San",
+            "email": "Flynsarmy@gmail.com"
+        }
+    ]
+}
